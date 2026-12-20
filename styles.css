@@ -86,3 +86,7 @@ a{color:inherit;text-decoration:none}
 .placeholder-mark{width:76px;height:76px;border:1px solid #d9bd78;border-radius:50%;display:grid;place-items:center;font:52px "Playfair Display",serif}
 .placeholder-note{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#e8d59f}
 @media(max-width:680px){.category-heading{display:block}.category-heading>p{margin-top:10px}.catalogue-categories{gap:42px}}
+
+/* Product prices */
+.product-info .product-price{min-height:0;margin:-8px 0 16px;color:#183426;font-size:17px;font-weight:700;letter-spacing:.2px}
+.product-info .product-price::before{content:"PRICE";display:block;margin-bottom:3px;color:#9a7a3c;font-size:8px;font-weight:700;letter-spacing:1.5px}
